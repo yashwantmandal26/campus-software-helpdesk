@@ -1,0 +1,2 @@
+# Keep shell scripts LF-encoded so Docker bash runs cleanly even when cloned on Windows
+*.sh text eol=lf
